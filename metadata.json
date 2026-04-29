@@ -1,0 +1,7 @@
+{
+  "name": "Candupay - Modern Mobility & Fintech",
+  "description": "Candupay: VAI + LONGE, PAGA + FÁCIL. A professional business presentation and branding for Angola's digital mobility revolution.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
